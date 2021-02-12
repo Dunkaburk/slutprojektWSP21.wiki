@@ -2,3 +2,7 @@ Dokumentering:
 
 2021-02-05:
 Idag har mappstrukturen av hela projektet implementerats. Jag har också skapat ett antal basvyer i slim. Men jag har valt att primärt kopiera CSS koden från en tidigare uppgift vi hade då CSS inte bedöms. Jag har dessutom börjat på registreringsfunktionen och om allt fungerar som det ska bör nu databasen kunna ta upp nya användare. Detta gjorde jag likt TODO applikationen med en register sida med ett formulär på. Lösenordet är dessutom krypterat.
+
+
+2021-02-12:
+Idag har primärt varit en dag då jag försökt implementera funktionaliteten av ett MVC system. Särskilt model.rb satte jag igång med att skapa. Routesen ligger fortfarande kvar i Controllern, app.rb, men log in och register funktionaliteten sitter numera i model.rb. Register och log in tar som input det controller tagit upp som användarnamn och lösenord från formuläret och jämför det med databasen. Jag har även skapat en "Helper-Funktion" i model.rb som kopplar till databasen. Mer än det har jag bråkat med att försöka få register funktionen att fungera då den inte verkar hitta min route överhuvudtaget. Jag har frågat Emil om hjälp men hittils har vi inte nått en slutsats till vad problemet kan härstamma från.
