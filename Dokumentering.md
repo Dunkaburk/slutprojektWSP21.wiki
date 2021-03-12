@@ -1,3 +1,6 @@
+ER-Diagram:
+
+
 Dokumentering:
 
 2021-02-05:
@@ -12,3 +15,6 @@ Under dagens lektion har registrering och login funktionaliteten fixats. Problem
 
 2021-03-05:
 Under dagens lektion har inte mycket ådskakommits eftersom mycket av lektionen gick åt till en genomgång och jag var tvungen att lämna tidigare för ett prov men jag har stött på ett antal problem idag. Primärt med att dropdown menyn som ska finnas i min registerings vy, baserad på en each loop av alla klasser från databasen inte fungerar. Jag kommer att vidare undersöka problemet nästa lektion.
+
+2021-03-12:
+Jag har nått en total flaskhals i dropdown menyn där man ska välja klass. På något sätt verkar ingenting riktigt fungera. Jag valde därför att tills vidare gå vidare till att tänka på hur jag ska lösa det framtida problemet av hur jag ska kalla på lektionerna till klassernas scheman. Jag har för tillfället manuellt skapat 11 st lektioner i databasen. För att uppnå en många till många relation ska jag se till att från index.slim, beroende på vilken klass eleven tillhör, kalla på ett flertal element från lektions-tabellen som tillsammans skapar ett komplett schema. Men jag är osäker på hur man skulle kunna välja att kalla på flera element samtidigt endast utifrån ett enda schema.
