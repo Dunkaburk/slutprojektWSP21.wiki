@@ -18,3 +18,6 @@ Under dagens lektion har inte mycket ådskakommits eftersom mycket av lektionen 
 
 2021-03-12:
 Jag har nått en total flaskhals i dropdown menyn där man ska välja klass. På något sätt verkar ingenting riktigt fungera. Jag valde därför att tills vidare gå vidare till att tänka på hur jag ska lösa det framtida problemet av hur jag ska kalla på lektionerna till klassernas scheman. Jag har för tillfället manuellt skapat 11 st lektioner i databasen. För att uppnå en många till många relation ska jag se till att från index.slim, beroende på vilken klass eleven tillhör, kalla på ett flertal element från lektions-tabellen som tillsammans skapar ett komplett schema. Men jag är osäker på hur man skulle kunna välja att kalla på flera element samtidigt endast utifrån ett enda schema.
+
+2021-03-19:
+Jag har idag fortfarande inte lyckats lösa problemet. Jag testade att föra över klasserna via locals men utan vidare resultat. Jag testade också att använda en helper funktion för att skapa en each loop i slim filen men det fungerade ej. Min variabel verkar odefinerad på specifikt min dator för att när Emil testar koden fungerar allt väl. Jag ska försöka lösa det till nästa gång.
