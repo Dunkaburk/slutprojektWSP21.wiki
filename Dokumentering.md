@@ -21,3 +21,6 @@ Jag har nått en total flaskhals i dropdown menyn där man ska välja klass. På
 
 2021-03-19:
 Jag har idag fortfarande inte lyckats lösa problemet. Jag testade att föra över klasserna via locals men utan vidare resultat. Jag testade också att använda en helper funktion för att skapa en each loop i slim filen men det fungerade ej. Min variabel verkar odefinerad på specifikt min dator för att när Emil testar koden fungerar allt väl. Jag ska försöka lösa det till nästa gång.
+
+2021-03-26:
+Idag har jag äntligen löst problemet jag hade tidigare. Efter att ha startat om och ändrat aningen i en route fungerar det plötsligt som det ska. Det jag istället jobbar på nu är att se till att varje klass kan få ett eget schema som byggs från ett antal lektioner som finns inne i databasen som en tabell. Samma lektion ska allså kunna finnas på flera olika scheman samtidigt i en förrutbestämd ordning. Alltså en många-många relation. Jag hoppas kunna gå djupare in i det nästa lektion
